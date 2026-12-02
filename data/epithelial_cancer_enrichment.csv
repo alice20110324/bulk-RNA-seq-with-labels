@@ -1,0 +1,224 @@
+﻿source,term,p_value,term_size,n_overlap
+GO:BP,mitotic cell cycle process,0.0,747,299
+GO:BP,mitotic cell cycle,0.0,893,299
+GO:BP,cell cycle process,0.0,1290,299
+GO:BP,cell cycle,0.0,1668,299
+GO:BP,cell division,0.0,656,299
+GO:BP,regulation of cell cycle process,0.0,728,299
+GO:BP,nuclear division,0.0,450,299
+GO:BP,chromosome segregation,0.0,432,299
+GO:BP,nuclear chromosome segregation,0.0,324,299
+GO:BP,cell cycle phase transition,0.0,534,299
+GO:BP,organelle fission,0.0,497,299
+GO:BP,sister chromatid segregation,0.0,235,299
+GO:BP,chromosome organization,0.0,575,299
+GO:BP,regulation of cell cycle,0.0,1088,299
+GO:BP,mitotic sister chromatid segregation,0.0,194,299
+GO:BP,mitotic nuclear division,0.0,283,299
+GO:BP,mitotic cell cycle phase transition,0.0,426,299
+GO:BP,regulation of cell cycle phase transition,0.0,432,299
+GO:BP,DNA replication,0.0,300,299
+GO:BP,DNA metabolic process,0.0,998,299
+GO:BP,cell cycle checkpoint signaling,0.0,186,299
+GO:BP,regulation of mitotic cell cycle,0.0,489,299
+GO:BP,organelle organization,0.0,3573,299
+GO:BP,DNA-templated DNA replication,0.0,162,299
+GO:BP,positive regulation of cell cycle,0.0,349,299
+GO:BP,negative regulation of cell cycle phase transition,0.0,249,299
+GO:BP,negative regulation of cell cycle process,0.0,290,299
+GO:BP,regulation of chromosome segregation,0.0,132,299
+GO:BP,regulation of mitotic cell cycle phase transition,0.0,327,299
+GO:BP,positive regulation of cell cycle process,0.0,259,299
+GO:BP,regulation of chromosome separation,0.0,77,299
+GO:BP,cytoskeleton organization,0.0,1534,299
+GO:BP,negative regulation of cell cycle,0.0,374,299
+GO:BP,chromosome separation,0.0,84,299
+GO:BP,regulation of organelle organization,0.0,1167,299
+GO:BP,DNA repair,0.0,622,299
+GO:BP,microtubule cytoskeleton organization involved in mitosis,0.0,171,299
+GO:BP,spindle organization,0.0,210,299
+GO:BP,mitotic cell cycle checkpoint signaling,0.0,137,299
+GO:BP,regulation of sister chromatid segregation,0.0,107,299
+GO:BP,regulation of chromosome organization,0.0,241,299
+GO:BP,metaphase/anaphase transition of mitotic cell cycle,0.0,97,299
+GO:BP,microtubule cytoskeleton organization,0.0,681,299
+GO:BP,DNA damage response,0.0,929,299
+GO:BP,metaphase/anaphase transition of cell cycle,0.0,100,299
+GO:BP,mitotic spindle organization,0.0,137,299
+GO:BP,cellular response to stress,0.0,1856,299
+GO:BP,metaphase chromosome alignment,0.0,106,299
+GO:BP,regulation of mitotic metaphase/anaphase transition,0.0,93,299
+GO:BP,chromosome localization,0.0,125,299
+GO:BP,regulation of metaphase/anaphase transition of cell cycle,0.0,96,299
+GO:BP,DNA recombination,0.0,348,299
+GO:BP,negative regulation of mitotic cell cycle phase transition,0.0,173,299
+GO:BP,microtubule-based process,0.0,1015,299
+GO:BP,regulation of mitotic sister chromatid separation,0.0,62,299
+GO:BP,regulation of mitotic nuclear division,0.0,121,299
+GO:BP,negative regulation of mitotic cell cycle,0.0,223,299
+GO:BP,mitotic sister chromatid separation,0.0,65,299
+GO:BP,double-strand break repair,0.0,322,299
+GO:BP,regulation of nuclear division,0.0,147,299
+GO:BP,regulation of mitotic sister chromatid segregation,0.0,57,299
+KEGG,Cell cycle,0.0,158,299
+GO:BP,negative regulation of mitotic nuclear division,0.0,59,299
+GO:BP,meiotic nuclear division,0.0,199,299
+GO:BP,meiotic cell cycle process,0.0,222,299
+GO:BP,spindle assembly checkpoint signaling,0.0,49,299
+GO:BP,mitotic spindle checkpoint signaling,0.0,49,299
+GO:BP,mitotic spindle assembly checkpoint signaling,0.0,49,299
+GO:BP,DNA integrity checkpoint signaling,0.0,124,299
+GO:BP,spindle checkpoint signaling,0.0,50,299
+GO:BP,negative regulation of sister chromatid segregation,0.0,51,299
+GO:BP,negative regulation of mitotic sister chromatid separation,0.0,51,299
+GO:BP,negative regulation of mitotic metaphase/anaphase transition,0.0,51,299
+GO:BP,negative regulation of mitotic sister chromatid segregation,0.0,51,299
+GO:BP,negative regulation of nuclear division,0.0,65,299
+GO:BP,negative regulation of chromosome separation,0.0,53,299
+GO:BP,negative regulation of chromosome segregation,0.0,53,299
+GO:BP,negative regulation of metaphase/anaphase transition of cell cycle,0.0,53,299
+GO:BP,mitotic cytokinesis,0.0,99,299
+GO:BP,cell cycle DNA replication,0.0,45,299
+GO:BP,DNA-templated DNA replication maintenance of fidelity,0.0,59,299
+GO:BP,double-strand break repair via homologous recombination,0.0,187,299
+GO:BP,positive regulation of cellular process,0.0,5739,299
+GO:BP,G1/S transition of mitotic cell cycle,0.0,212,299
+GO:BP,cell cycle G1/S phase transition,0.0,239,299
+GO:BP,recombinational repair,0.0,192,299
+GO:BP,cytokinesis,0.0,194,299
+GO:BP,regulation of cellular component organization,0.0,2427,299
+GO:BP,meiotic cell cycle,0.0,295,299
+GO:BP,negative regulation of chromosome organization,0.0,97,299
+GO:BP,positive regulation of biological process,0.0,6150,299
+GO:BP,nuclear DNA replication,0.0,41,299
+GO:BP,DNA strand elongation involved in DNA replication,0.0,15,299
+GO:BP,attachment of spindle microtubules to kinetochore,0.0,54,299
+GO:BP,cellular component organization,0.0,8325,299
+GO:BP,cytoskeleton-dependent cytokinesis,0.0,127,299
+GO:BP,cellular component organization or biogenesis,0.0,8538,299
+GO:BP,mitotic metaphase chromosome alignment,0.0,65,299
+GO:BP,membraneless organelle assembly,0.0,436,299
+GO:BP,spindle assembly,0.0,139,299
+GO:BP,replication fork processing,0.0,52,299
+GO:BP,kinetochore organization,0.0,29,299
+GO:BP,positive regulation of chromosome segregation,0.0,30,299
+GO:BP,regulation of DNA metabolic process,0.0,485,299
+GO:BP,meiosis I,1e-06,132,299
+GO:BP,regulation of attachment of spindle microtubules to kinetochore,1e-06,23,299
+KEGG,DNA replication,1e-06,36,299
+GO:BP,cell cycle G2/M phase transition,1e-06,156,299
+GO:BP,regulation of cellular process,2e-06,11962,299
+GO:BP,negative regulation of organelle organization,2e-06,357,299
+GO:BP,meiosis I cell cycle process,2e-06,142,299
+GO:BP,signal transduction in response to DNA damage,3e-06,192,299
+GO:BP,organelle localization,5e-06,614,299
+GO:BP,regulation of biological process,5e-06,12397,299
+KEGG,Biosynthesis of amino acids,8e-06,74,299
+GO:BP,positive regulation of cell cycle phase transition,1e-05,112,299
+GO:BP,DNA damage checkpoint signaling,1.4e-05,115,299
+GO:BP,G2/M transition of mitotic cell cycle,1.6e-05,139,299
+GO:BP,meiotic chromosome segregation,1.7e-05,96,299
+GO:BP,regulation of DNA replication,1.7e-05,117,299
+GO:BP,centrosome cycle,2.6e-05,144,299
+GO:BP,response to stress,2.7e-05,3984,299
+GO:BP,positive regulation of mitotic cell cycle,3.1e-05,123,299
+GO:BP,desmosome organization,3.5e-05,14,299
+GO:BP,cell population proliferation,3.9e-05,1961,299
+GO:BP,regulation of cell cycle checkpoint,4e-05,49,299
+GO:BP,regulation of G2/M transition of mitotic cell cycle,4.2e-05,104,299
+KEGG,Fanconi anemia pathway,4.5e-05,54,299
+GO:BP,biological regulation,5.1e-05,12804,299
+KEGG,Homologous recombination,5.7e-05,41,299
+GO:BP,cellular response to stimulus,5.7e-05,7425,299
+GO:BP,DNA strand elongation,6.4e-05,37,299
+GO:BP,microtubule organizing center organization,7.8e-05,157,299
+GO:BP,multicellular organism development,9.5e-05,4690,299
+GO:BP,regulation of cell division,9.8e-05,186,299
+GO:BP,positive regulation of mitotic cell cycle phase transition,0.0001,91,299
+GO:BP,assembly of actomyosin apparatus involved in cytokinesis,0.000113,9,299
+GO:BP,actomyosin contractile ring assembly,0.000113,9,299
+GO:BP,regulation of cytokinesis,0.000126,93,299
+GO:BP,mitotic DNA replication,0.000139,17,299
+GO:BP,regulation of cell cycle G2/M phase transition,0.000158,117,299
+GO:BP,mitotic DNA integrity checkpoint signaling,0.000158,75,299
+GO:BP,intracellular signal transduction,0.00016,2963,299
+GO:BP,mitotic spindle assembly,0.000204,77,299
+KEGG,Motor proteins,0.000216,194,299
+GO:BP,actomyosin contractile ring organization,0.000224,10,299
+GO:BP,chromosome condensation,0.000269,44,299
+GO:BP,animal organ development,0.00034,3018,299
+GO:BP,DNA replication checkpoint signaling,0.00042,20,299
+GO:BP,positive regulation of chromosome separation,0.000433,32,299
+GO:BP,reproductive process,0.000472,1592,299
+GO:BP,base-excision repair,0.000545,48,299
+GO:BP,double-strand break repair via break-induced replication,0.000687,12,299
+GO:BP,regulation of cytoskeleton organization,0.000808,531,299
+GO:BP,negative regulation of cellular component organization,0.000885,695,299
+GO:BP,bundle of His cell-Purkinje myocyte adhesion involved in cell communication,0.001011,6,299
+GO:BP,mitotic G2 DNA damage checkpoint signaling,0.001024,36,299
+GO:BP,regulation of cell population proliferation,0.001101,1639,299
+GO:BP,mitotic DNA damage checkpoint signaling,0.001104,71,299
+GO:BP,mitotic G2/M transition checkpoint,0.001399,54,299
+GO:BP,DNA replication initiation,0.001512,38,299
+GO:BP,spindle elongation,0.001698,14,299
+GO:BP,kinetochore assembly,0.001813,25,299
+GO:BP,regulation of spindle checkpoint,0.001813,25,299
+GO:BP,attachment of mitotic spindle microtubules to kinetochore,0.001813,25,299
+GO:BP,in utero embryonic development,0.001987,405,299
+GO:BP,regulation of transferase activity,0.002227,408,299
+GO:BP,actin filament-based process,0.00228,816,299
+GO:BP,cardiac muscle cell-cardiac muscle cell adhesion,0.002333,7,299
+GO:BP,regulation of catalytic activity,0.002383,774,299
+KEGG,Cellular senescence,0.002475,156,299
+GO:BP,inner cell mass cell proliferation,0.002518,15,299
+GO:BP,regulation of DNA-templated DNA replication,0.002599,41,299
+GO:BP,negative regulation of DNA metabolic process,0.004108,131,299
+KEGG,Carbon metabolism,0.004559,116,299
+GO:BP,positive regulation of chromosome condensation,0.004615,8,299
+GO:BP,response to stimulus,0.00514,9051,299
+GO:BP,positive regulation of molecular function,0.005144,590,299
+KEGG,p53 signaling pathway,0.005931,75,299
+GO:BP,programmed cell death,0.006475,1958,299
+GO:BP,cell death,0.006868,1962,299
+GO:BP,anatomical structure development,0.007306,5948,299
+GO:BP,homologous recombination,0.007509,67,299
+GO:BP,positive regulation of macromolecule metabolic process,0.007635,3152,299
+GO:BP,positive regulation of cytokinesis,0.007838,48,299
+GO:BP,telomere maintenance via semi-conservative replication,0.008217,9,299
+GO:BP,negative regulation of G2/M transition of mitotic cell cycle,0.009398,69,299
+GO:BP,positive regulation of cell population proliferation,0.009661,923,299
+GO:BP,positive regulation of catalytic activity,0.010487,452,299
+GO:BP,negative regulation of cell cycle G2/M phase transition,0.011676,71,299
+GO:BP,regulation of cell cycle G1/S phase transition,0.011844,175,299
+GO:BP,regulation of microtubule-based process,0.012282,272,299
+GO:BP,apoptotic process,0.012961,1898,299
+GO:BP,positive regulation of organelle organization,0.013174,499,299
+GO:BP,positive regulation of cell division,0.014225,96,299
+GO:BP,regulation of G1/S transition of mitotic cell cycle,0.015288,150,299
+KEGG,Progesterone-mediated oocyte maturation,0.015402,109,299
+KEGG,Oocyte meiosis,0.018512,137,299
+KEGG,Glycolysis / Gluconeogenesis,0.019826,67,299
+GO:BP,mitotic spindle midzone assembly,0.021054,11,299
+GO:BP,centrosome duplication,0.023671,78,299
+GO:BP,blastocyst growth,0.025768,23,299
+GO:BP,cell differentiation involved in embryonic placenta development,0.025768,23,299
+GO:BP,regulation of molecular function,0.027713,1070,299
+GO:BP,mitotic spindle elongation,0.031237,12,299
+GO:BP,regulation of chromosome condensation,0.031237,12,299
+GO:BP,regulation of ventricular cardiac muscle cell action potential,0.031237,12,299
+GO:BP,positive regulation of mitotic cell cycle spindle assembly checkpoint,0.031237,12,299
+GO:BP,embryo development,0.031567,1126,299
+GO:BP,reciprocal homologous recombination,0.031896,59,299
+GO:BP,reciprocal meiotic recombination,0.031896,59,299
+GO:BP,positive regulation of cell cycle G1/S phase transition,0.031896,59,299
+GO:BP,regulation of mitotic spindle checkpoint,0.032182,24,299
+GO:BP,negative regulation of DNA replication,0.032182,24,299
+GO:BP,regulation of mitotic cell cycle spindle assembly checkpoint,0.032182,24,299
+GO:BP,positive regulation of metabolic process,0.034947,3410,299
+GO:BP,telomere maintenance,0.035548,164,299
+GO:BP,epithelium development,0.036614,1234,299
+GO:BP,DNA biosynthetic process,0.037627,165,299
+GO:BP,cortical actin cytoskeleton organization,0.038215,41,299
+GO:BP,actin cytoskeleton organization,0.043953,716,299
+GO:BP,positive regulation of spindle checkpoint,0.04463,13,299
+GO:BP,regulation of actin filament-based process,0.049766,382,299

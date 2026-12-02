@@ -1,0 +1,502 @@
+﻿axis,source,term,p_value,term_size,n_overlap
+epithelial_cancer,GO:BP,mitotic cell cycle process,0.0,747,299
+epithelial_cancer,GO:BP,mitotic cell cycle,0.0,893,299
+epithelial_cancer,GO:BP,cell cycle process,0.0,1290,299
+epithelial_cancer,GO:BP,cell cycle,0.0,1668,299
+epithelial_cancer,GO:BP,cell division,0.0,656,299
+epithelial_cancer,GO:BP,regulation of cell cycle process,0.0,728,299
+epithelial_cancer,GO:BP,nuclear division,0.0,450,299
+epithelial_cancer,GO:BP,chromosome segregation,0.0,432,299
+epithelial_cancer,GO:BP,nuclear chromosome segregation,0.0,324,299
+epithelial_cancer,GO:BP,cell cycle phase transition,0.0,534,299
+epithelial_cancer,GO:BP,organelle fission,0.0,497,299
+epithelial_cancer,GO:BP,sister chromatid segregation,0.0,235,299
+epithelial_cancer,GO:BP,chromosome organization,0.0,575,299
+epithelial_cancer,GO:BP,regulation of cell cycle,0.0,1088,299
+epithelial_cancer,GO:BP,mitotic sister chromatid segregation,0.0,194,299
+epithelial_cancer,GO:BP,mitotic nuclear division,0.0,283,299
+epithelial_cancer,GO:BP,mitotic cell cycle phase transition,0.0,426,299
+epithelial_cancer,GO:BP,regulation of cell cycle phase transition,0.0,432,299
+epithelial_cancer,GO:BP,DNA replication,0.0,300,299
+epithelial_cancer,GO:BP,DNA metabolic process,0.0,998,299
+epithelial_cancer,GO:BP,cell cycle checkpoint signaling,0.0,186,299
+epithelial_cancer,GO:BP,regulation of mitotic cell cycle,0.0,489,299
+epithelial_cancer,GO:BP,organelle organization,0.0,3573,299
+epithelial_cancer,GO:BP,DNA-templated DNA replication,0.0,162,299
+epithelial_cancer,GO:BP,positive regulation of cell cycle,0.0,349,299
+epithelial_cancer,GO:BP,negative regulation of cell cycle phase transition,0.0,249,299
+epithelial_cancer,GO:BP,negative regulation of cell cycle process,0.0,290,299
+epithelial_cancer,GO:BP,regulation of chromosome segregation,0.0,132,299
+epithelial_cancer,GO:BP,regulation of mitotic cell cycle phase transition,0.0,327,299
+epithelial_cancer,GO:BP,positive regulation of cell cycle process,0.0,259,299
+epithelial_cancer,GO:BP,regulation of chromosome separation,0.0,77,299
+epithelial_cancer,GO:BP,cytoskeleton organization,0.0,1534,299
+epithelial_cancer,GO:BP,negative regulation of cell cycle,0.0,374,299
+epithelial_cancer,GO:BP,chromosome separation,0.0,84,299
+epithelial_cancer,GO:BP,regulation of organelle organization,0.0,1167,299
+epithelial_cancer,GO:BP,DNA repair,0.0,622,299
+epithelial_cancer,GO:BP,microtubule cytoskeleton organization involved in mitosis,0.0,171,299
+epithelial_cancer,GO:BP,spindle organization,0.0,210,299
+epithelial_cancer,GO:BP,mitotic cell cycle checkpoint signaling,0.0,137,299
+epithelial_cancer,GO:BP,regulation of sister chromatid segregation,0.0,107,299
+epithelial_cancer,GO:BP,regulation of chromosome organization,0.0,241,299
+epithelial_cancer,GO:BP,metaphase/anaphase transition of mitotic cell cycle,0.0,97,299
+epithelial_cancer,GO:BP,microtubule cytoskeleton organization,0.0,681,299
+epithelial_cancer,GO:BP,DNA damage response,0.0,929,299
+epithelial_cancer,GO:BP,metaphase/anaphase transition of cell cycle,0.0,100,299
+epithelial_cancer,GO:BP,mitotic spindle organization,0.0,137,299
+epithelial_cancer,GO:BP,cellular response to stress,0.0,1856,299
+epithelial_cancer,GO:BP,metaphase chromosome alignment,0.0,106,299
+epithelial_cancer,GO:BP,regulation of mitotic metaphase/anaphase transition,0.0,93,299
+epithelial_cancer,GO:BP,chromosome localization,0.0,125,299
+epithelial_cancer,GO:BP,regulation of metaphase/anaphase transition of cell cycle,0.0,96,299
+epithelial_cancer,GO:BP,DNA recombination,0.0,348,299
+epithelial_cancer,GO:BP,negative regulation of mitotic cell cycle phase transition,0.0,173,299
+epithelial_cancer,GO:BP,microtubule-based process,0.0,1015,299
+epithelial_cancer,GO:BP,regulation of mitotic sister chromatid separation,0.0,62,299
+epithelial_cancer,GO:BP,regulation of mitotic nuclear division,0.0,121,299
+epithelial_cancer,GO:BP,negative regulation of mitotic cell cycle,0.0,223,299
+epithelial_cancer,GO:BP,mitotic sister chromatid separation,0.0,65,299
+epithelial_cancer,GO:BP,double-strand break repair,0.0,322,299
+epithelial_cancer,GO:BP,regulation of nuclear division,0.0,147,299
+epithelial_cancer,GO:BP,regulation of mitotic sister chromatid segregation,0.0,57,299
+epithelial_cancer,KEGG,Cell cycle,0.0,158,299
+epithelial_cancer,GO:BP,negative regulation of mitotic nuclear division,0.0,59,299
+epithelial_cancer,GO:BP,meiotic nuclear division,0.0,199,299
+epithelial_cancer,GO:BP,meiotic cell cycle process,0.0,222,299
+epithelial_cancer,GO:BP,spindle assembly checkpoint signaling,0.0,49,299
+epithelial_cancer,GO:BP,mitotic spindle checkpoint signaling,0.0,49,299
+epithelial_cancer,GO:BP,mitotic spindle assembly checkpoint signaling,0.0,49,299
+epithelial_cancer,GO:BP,DNA integrity checkpoint signaling,0.0,124,299
+epithelial_cancer,GO:BP,spindle checkpoint signaling,0.0,50,299
+epithelial_cancer,GO:BP,negative regulation of sister chromatid segregation,0.0,51,299
+epithelial_cancer,GO:BP,negative regulation of mitotic sister chromatid separation,0.0,51,299
+epithelial_cancer,GO:BP,negative regulation of mitotic metaphase/anaphase transition,0.0,51,299
+epithelial_cancer,GO:BP,negative regulation of mitotic sister chromatid segregation,0.0,51,299
+epithelial_cancer,GO:BP,negative regulation of nuclear division,0.0,65,299
+epithelial_cancer,GO:BP,negative regulation of chromosome separation,0.0,53,299
+epithelial_cancer,GO:BP,negative regulation of chromosome segregation,0.0,53,299
+epithelial_cancer,GO:BP,negative regulation of metaphase/anaphase transition of cell cycle,0.0,53,299
+epithelial_cancer,GO:BP,mitotic cytokinesis,0.0,99,299
+epithelial_cancer,GO:BP,cell cycle DNA replication,0.0,45,299
+epithelial_cancer,GO:BP,DNA-templated DNA replication maintenance of fidelity,0.0,59,299
+epithelial_cancer,GO:BP,double-strand break repair via homologous recombination,0.0,187,299
+epithelial_cancer,GO:BP,positive regulation of cellular process,0.0,5739,299
+epithelial_cancer,GO:BP,G1/S transition of mitotic cell cycle,0.0,212,299
+epithelial_cancer,GO:BP,cell cycle G1/S phase transition,0.0,239,299
+epithelial_cancer,GO:BP,recombinational repair,0.0,192,299
+epithelial_cancer,GO:BP,cytokinesis,0.0,194,299
+epithelial_cancer,GO:BP,regulation of cellular component organization,0.0,2427,299
+epithelial_cancer,GO:BP,meiotic cell cycle,0.0,295,299
+epithelial_cancer,GO:BP,negative regulation of chromosome organization,0.0,97,299
+epithelial_cancer,GO:BP,positive regulation of biological process,0.0,6150,299
+epithelial_cancer,GO:BP,nuclear DNA replication,0.0,41,299
+epithelial_cancer,GO:BP,DNA strand elongation involved in DNA replication,0.0,15,299
+epithelial_cancer,GO:BP,attachment of spindle microtubules to kinetochore,0.0,54,299
+epithelial_cancer,GO:BP,cellular component organization,0.0,8325,299
+epithelial_cancer,GO:BP,cytoskeleton-dependent cytokinesis,0.0,127,299
+epithelial_cancer,GO:BP,cellular component organization or biogenesis,0.0,8538,299
+epithelial_cancer,GO:BP,mitotic metaphase chromosome alignment,0.0,65,299
+epithelial_cancer,GO:BP,membraneless organelle assembly,0.0,436,299
+epithelial_cancer,GO:BP,spindle assembly,0.0,139,299
+epithelial_cancer,GO:BP,replication fork processing,0.0,52,299
+epithelial_cancer,GO:BP,kinetochore organization,0.0,29,299
+epithelial_cancer,GO:BP,positive regulation of chromosome segregation,0.0,30,299
+epithelial_cancer,GO:BP,regulation of DNA metabolic process,0.0,485,299
+epithelial_cancer,GO:BP,meiosis I,1e-06,132,299
+epithelial_cancer,GO:BP,regulation of attachment of spindle microtubules to kinetochore,1e-06,23,299
+epithelial_cancer,KEGG,DNA replication,1e-06,36,299
+epithelial_cancer,GO:BP,cell cycle G2/M phase transition,1e-06,156,299
+epithelial_cancer,GO:BP,regulation of cellular process,2e-06,11962,299
+epithelial_cancer,GO:BP,negative regulation of organelle organization,2e-06,357,299
+epithelial_cancer,GO:BP,meiosis I cell cycle process,2e-06,142,299
+epithelial_cancer,GO:BP,signal transduction in response to DNA damage,3e-06,192,299
+epithelial_cancer,GO:BP,organelle localization,5e-06,614,299
+epithelial_cancer,GO:BP,regulation of biological process,5e-06,12397,299
+epithelial_cancer,KEGG,Biosynthesis of amino acids,8e-06,74,299
+epithelial_cancer,GO:BP,positive regulation of cell cycle phase transition,1e-05,112,299
+epithelial_cancer,GO:BP,DNA damage checkpoint signaling,1.4e-05,115,299
+epithelial_cancer,GO:BP,G2/M transition of mitotic cell cycle,1.6e-05,139,299
+epithelial_cancer,GO:BP,meiotic chromosome segregation,1.7e-05,96,299
+epithelial_cancer,GO:BP,regulation of DNA replication,1.7e-05,117,299
+epithelial_cancer,GO:BP,centrosome cycle,2.6e-05,144,299
+epithelial_cancer,GO:BP,response to stress,2.7e-05,3984,299
+epithelial_cancer,GO:BP,positive regulation of mitotic cell cycle,3.1e-05,123,299
+epithelial_cancer,GO:BP,desmosome organization,3.5e-05,14,299
+epithelial_cancer,GO:BP,cell population proliferation,3.9e-05,1961,299
+epithelial_cancer,GO:BP,regulation of cell cycle checkpoint,4e-05,49,299
+epithelial_cancer,GO:BP,regulation of G2/M transition of mitotic cell cycle,4.2e-05,104,299
+epithelial_cancer,KEGG,Fanconi anemia pathway,4.5e-05,54,299
+epithelial_cancer,GO:BP,biological regulation,5.1e-05,12804,299
+epithelial_cancer,KEGG,Homologous recombination,5.7e-05,41,299
+epithelial_cancer,GO:BP,cellular response to stimulus,5.7e-05,7425,299
+epithelial_cancer,GO:BP,DNA strand elongation,6.4e-05,37,299
+epithelial_cancer,GO:BP,microtubule organizing center organization,7.8e-05,157,299
+epithelial_cancer,GO:BP,multicellular organism development,9.5e-05,4690,299
+epithelial_cancer,GO:BP,regulation of cell division,9.8e-05,186,299
+epithelial_cancer,GO:BP,positive regulation of mitotic cell cycle phase transition,0.0001,91,299
+epithelial_cancer,GO:BP,assembly of actomyosin apparatus involved in cytokinesis,0.000113,9,299
+epithelial_cancer,GO:BP,actomyosin contractile ring assembly,0.000113,9,299
+epithelial_cancer,GO:BP,regulation of cytokinesis,0.000126,93,299
+epithelial_cancer,GO:BP,mitotic DNA replication,0.000139,17,299
+epithelial_cancer,GO:BP,regulation of cell cycle G2/M phase transition,0.000158,117,299
+epithelial_cancer,GO:BP,mitotic DNA integrity checkpoint signaling,0.000158,75,299
+epithelial_cancer,GO:BP,intracellular signal transduction,0.00016,2963,299
+epithelial_cancer,GO:BP,mitotic spindle assembly,0.000204,77,299
+epithelial_cancer,KEGG,Motor proteins,0.000216,194,299
+epithelial_cancer,GO:BP,actomyosin contractile ring organization,0.000224,10,299
+epithelial_cancer,GO:BP,chromosome condensation,0.000269,44,299
+epithelial_cancer,GO:BP,animal organ development,0.00034,3018,299
+epithelial_cancer,GO:BP,DNA replication checkpoint signaling,0.00042,20,299
+epithelial_cancer,GO:BP,positive regulation of chromosome separation,0.000433,32,299
+epithelial_cancer,GO:BP,reproductive process,0.000472,1592,299
+epithelial_cancer,GO:BP,base-excision repair,0.000545,48,299
+epithelial_cancer,GO:BP,double-strand break repair via break-induced replication,0.000687,12,299
+epithelial_cancer,GO:BP,regulation of cytoskeleton organization,0.000808,531,299
+epithelial_cancer,GO:BP,negative regulation of cellular component organization,0.000885,695,299
+epithelial_cancer,GO:BP,bundle of His cell-Purkinje myocyte adhesion involved in cell communication,0.001011,6,299
+epithelial_cancer,GO:BP,mitotic G2 DNA damage checkpoint signaling,0.001024,36,299
+epithelial_cancer,GO:BP,regulation of cell population proliferation,0.001101,1639,299
+epithelial_cancer,GO:BP,mitotic DNA damage checkpoint signaling,0.001104,71,299
+epithelial_cancer,GO:BP,mitotic G2/M transition checkpoint,0.001399,54,299
+epithelial_cancer,GO:BP,DNA replication initiation,0.001512,38,299
+epithelial_cancer,GO:BP,spindle elongation,0.001698,14,299
+epithelial_cancer,GO:BP,kinetochore assembly,0.001813,25,299
+epithelial_cancer,GO:BP,regulation of spindle checkpoint,0.001813,25,299
+epithelial_cancer,GO:BP,attachment of mitotic spindle microtubules to kinetochore,0.001813,25,299
+epithelial_cancer,GO:BP,in utero embryonic development,0.001987,405,299
+epithelial_cancer,GO:BP,regulation of transferase activity,0.002227,408,299
+epithelial_cancer,GO:BP,actin filament-based process,0.00228,816,299
+epithelial_cancer,GO:BP,cardiac muscle cell-cardiac muscle cell adhesion,0.002333,7,299
+epithelial_cancer,GO:BP,regulation of catalytic activity,0.002383,774,299
+epithelial_cancer,KEGG,Cellular senescence,0.002475,156,299
+epithelial_cancer,GO:BP,inner cell mass cell proliferation,0.002518,15,299
+epithelial_cancer,GO:BP,regulation of DNA-templated DNA replication,0.002599,41,299
+epithelial_cancer,GO:BP,negative regulation of DNA metabolic process,0.004108,131,299
+epithelial_cancer,KEGG,Carbon metabolism,0.004559,116,299
+epithelial_cancer,GO:BP,positive regulation of chromosome condensation,0.004615,8,299
+epithelial_cancer,GO:BP,response to stimulus,0.00514,9051,299
+epithelial_cancer,GO:BP,positive regulation of molecular function,0.005144,590,299
+epithelial_cancer,KEGG,p53 signaling pathway,0.005931,75,299
+epithelial_cancer,GO:BP,programmed cell death,0.006475,1958,299
+epithelial_cancer,GO:BP,cell death,0.006868,1962,299
+epithelial_cancer,GO:BP,anatomical structure development,0.007306,5948,299
+epithelial_cancer,GO:BP,homologous recombination,0.007509,67,299
+epithelial_cancer,GO:BP,positive regulation of macromolecule metabolic process,0.007635,3152,299
+epithelial_cancer,GO:BP,positive regulation of cytokinesis,0.007838,48,299
+epithelial_cancer,GO:BP,telomere maintenance via semi-conservative replication,0.008217,9,299
+epithelial_cancer,GO:BP,negative regulation of G2/M transition of mitotic cell cycle,0.009398,69,299
+epithelial_cancer,GO:BP,positive regulation of cell population proliferation,0.009661,923,299
+epithelial_cancer,GO:BP,positive regulation of catalytic activity,0.010487,452,299
+epithelial_cancer,GO:BP,negative regulation of cell cycle G2/M phase transition,0.011676,71,299
+epithelial_cancer,GO:BP,regulation of cell cycle G1/S phase transition,0.011844,175,299
+epithelial_cancer,GO:BP,regulation of microtubule-based process,0.012282,272,299
+epithelial_cancer,GO:BP,apoptotic process,0.012961,1898,299
+epithelial_cancer,GO:BP,positive regulation of organelle organization,0.013174,499,299
+epithelial_cancer,GO:BP,positive regulation of cell division,0.014225,96,299
+epithelial_cancer,GO:BP,regulation of G1/S transition of mitotic cell cycle,0.015288,150,299
+epithelial_cancer,KEGG,Progesterone-mediated oocyte maturation,0.015402,109,299
+epithelial_cancer,KEGG,Oocyte meiosis,0.018512,137,299
+epithelial_cancer,KEGG,Glycolysis / Gluconeogenesis,0.019826,67,299
+epithelial_cancer,GO:BP,mitotic spindle midzone assembly,0.021054,11,299
+epithelial_cancer,GO:BP,centrosome duplication,0.023671,78,299
+epithelial_cancer,GO:BP,blastocyst growth,0.025768,23,299
+epithelial_cancer,GO:BP,cell differentiation involved in embryonic placenta development,0.025768,23,299
+epithelial_cancer,GO:BP,regulation of molecular function,0.027713,1070,299
+epithelial_cancer,GO:BP,mitotic spindle elongation,0.031237,12,299
+epithelial_cancer,GO:BP,regulation of chromosome condensation,0.031237,12,299
+epithelial_cancer,GO:BP,regulation of ventricular cardiac muscle cell action potential,0.031237,12,299
+epithelial_cancer,GO:BP,positive regulation of mitotic cell cycle spindle assembly checkpoint,0.031237,12,299
+epithelial_cancer,GO:BP,embryo development,0.031567,1126,299
+epithelial_cancer,GO:BP,reciprocal homologous recombination,0.031896,59,299
+epithelial_cancer,GO:BP,reciprocal meiotic recombination,0.031896,59,299
+epithelial_cancer,GO:BP,positive regulation of cell cycle G1/S phase transition,0.031896,59,299
+epithelial_cancer,GO:BP,regulation of mitotic spindle checkpoint,0.032182,24,299
+epithelial_cancer,GO:BP,negative regulation of DNA replication,0.032182,24,299
+epithelial_cancer,GO:BP,regulation of mitotic cell cycle spindle assembly checkpoint,0.032182,24,299
+epithelial_cancer,GO:BP,positive regulation of metabolic process,0.034947,3410,299
+epithelial_cancer,GO:BP,telomere maintenance,0.035548,164,299
+epithelial_cancer,GO:BP,epithelium development,0.036614,1234,299
+epithelial_cancer,GO:BP,DNA biosynthetic process,0.037627,165,299
+epithelial_cancer,GO:BP,cortical actin cytoskeleton organization,0.038215,41,299
+epithelial_cancer,GO:BP,actin cytoskeleton organization,0.043953,716,299
+epithelial_cancer,GO:BP,positive regulation of spindle checkpoint,0.04463,13,299
+epithelial_cancer,GO:BP,regulation of actin filament-based process,0.049766,382,299
+gi_tract,GO:BP,mitotic cell cycle process,0.0,747,300
+gi_tract,GO:BP,mitotic cell cycle,0.0,893,300
+gi_tract,GO:BP,cell cycle process,0.0,1290,300
+gi_tract,GO:BP,regulation of cell cycle process,0.0,728,300
+gi_tract,GO:BP,cell cycle,0.0,1668,300
+gi_tract,GO:BP,cell division,0.0,656,300
+gi_tract,GO:BP,nuclear division,0.0,450,300
+gi_tract,GO:BP,regulation of cell cycle,0.0,1088,300
+gi_tract,GO:BP,nuclear chromosome segregation,0.0,324,300
+gi_tract,GO:BP,chromosome organization,0.0,575,300
+gi_tract,GO:BP,mitotic cell cycle phase transition,0.0,426,300
+gi_tract,GO:BP,cell cycle phase transition,0.0,534,300
+gi_tract,GO:BP,chromosome segregation,0.0,432,300
+gi_tract,GO:BP,positive regulation of cellular process,0.0,5739,300
+gi_tract,GO:BP,positive regulation of biological process,0.0,6150,300
+gi_tract,GO:BP,organelle fission,0.0,497,300
+gi_tract,GO:BP,sister chromatid segregation,0.0,235,300
+gi_tract,GO:BP,mitotic sister chromatid segregation,0.0,194,300
+gi_tract,GO:BP,DNA metabolic process,0.0,998,300
+gi_tract,GO:BP,mitotic nuclear division,0.0,283,300
+gi_tract,GO:BP,biological regulation,0.0,12804,300
+gi_tract,GO:BP,regulation of cellular process,0.0,11962,300
+gi_tract,GO:BP,regulation of biological process,0.0,12397,300
+gi_tract,GO:BP,regulation of mitotic cell cycle,0.0,489,300
+gi_tract,GO:BP,anatomical structure development,0.0,5948,300
+gi_tract,GO:BP,cell population proliferation,0.0,1961,300
+gi_tract,GO:BP,animal organ development,0.0,3018,300
+gi_tract,GO:BP,regulation of mitotic cell cycle phase transition,0.0,327,300
+gi_tract,GO:BP,regulation of cell cycle phase transition,0.0,432,300
+gi_tract,GO:BP,developmental process,0.0,6535,300
+gi_tract,GO:BP,multicellular organism development,0.0,4690,300
+gi_tract,GO:BP,regulation of chromosome organization,0.0,241,300
+gi_tract,GO:BP,negative regulation of cell cycle process,0.0,290,300
+gi_tract,GO:BP,anatomical structure formation involved in morphogenesis,0.0,1190,300
+gi_tract,GO:BP,regulation of chromosome segregation,0.0,132,300
+gi_tract,GO:BP,negative regulation of biological process,0.0,5753,300
+gi_tract,GO:BP,regulation of cellular component organization,0.0,2427,300
+gi_tract,GO:BP,negative regulation of cellular process,0.0,5510,300
+gi_tract,GO:BP,system development,0.0,4023,300
+gi_tract,GO:BP,negative regulation of cell cycle phase transition,0.0,249,300
+gi_tract,GO:BP,cell cycle checkpoint signaling,0.0,186,300
+gi_tract,GO:BP,positive regulation of cell cycle process,0.0,259,300
+gi_tract,GO:BP,negative regulation of cell cycle,0.0,374,300
+gi_tract,GO:BP,embryo development,0.0,1126,300
+gi_tract,GO:BP,regulation of organelle organization,0.0,1167,300
+gi_tract,GO:BP,anatomical structure morphogenesis,0.0,2699,300
+gi_tract,GO:BP,extracellular matrix organization,0.0,307,300
+gi_tract,GO:BP,extracellular structure organization,0.0,308,300
+gi_tract,GO:BP,external encapsulating structure organization,0.0,309,300
+gi_tract,GO:BP,microtubule cytoskeleton organization involved in mitosis,0.0,171,300
+gi_tract,GO:BP,positive regulation of cell cycle,0.0,349,300
+gi_tract,GO:BP,negative regulation of mitotic cell cycle phase transition,0.0,173,300
+gi_tract,GO:BP,tube development,0.0,1094,300
+gi_tract,GO:BP,tissue morphogenesis,0.0,612,300
+gi_tract,GO:BP,mitotic cell cycle checkpoint signaling,0.0,137,300
+gi_tract,GO:BP,mitotic spindle organization,0.0,137,300
+gi_tract,GO:BP,collagen fibril organization,0.0,69,300
+gi_tract,GO:BP,tube morphogenesis,0.0,877,300
+gi_tract,GO:BP,regulation of cell population proliferation,0.0,1639,300
+gi_tract,GO:BP,regulation of cell differentiation,0.0,1549,300
+gi_tract,GO:BP,tissue development,0.0,2014,300
+gi_tract,GO:BP,spindle organization,0.0,210,300
+gi_tract,KEGG,Cell cycle,0.0,158,300
+gi_tract,GO:BP,positive regulation of macromolecule metabolic process,0.0,3152,300
+gi_tract,GO:BP,regulation of sister chromatid segregation,0.0,107,300
+gi_tract,GO:BP,positive regulation of metabolic process,0.0,3410,300
+gi_tract,GO:BP,DNA replication,0.0,300,300
+gi_tract,GO:BP,regulation of chromosome separation,0.0,77,300
+gi_tract,GO:BP,negative regulation of mitotic cell cycle,0.0,223,300
+gi_tract,GO:BP,regulation of DNA metabolic process,0.0,485,300
+gi_tract,GO:BP,cellular component organization or biogenesis,0.0,8538,300
+gi_tract,GO:BP,cell differentiation,0.0,4443,300
+gi_tract,GO:BP,cellular developmental process,0.0,4444,300
+gi_tract,GO:BP,morphogenesis of an epithelium,0.0,501,300
+gi_tract,GO:BP,chromosome separation,0.0,84,300
+gi_tract,GO:BP,cellular component organization,0.0,8325,300
+gi_tract,GO:BP,regulation of primary metabolic process,0.0,5215,300
+gi_tract,GO:BP,chromosome localization,0.0,125,300
+gi_tract,GO:BP,metaphase chromosome alignment,1e-06,106,300
+gi_tract,GO:BP,multicellular organismal process,1e-06,7337,300
+gi_tract,GO:BP,regulation of mitotic sister chromatid segregation,1e-06,57,300
+gi_tract,GO:BP,chordate embryonic development,1e-06,669,300
+gi_tract,GO:BP,regulation of developmental process,1e-06,2431,300
+gi_tract,GO:BP,negative regulation of nucleobase-containing compound metabolic process,1e-06,1510,300
+gi_tract,GO:BP,organelle organization,1e-06,3573,300
+gi_tract,GO:BP,microtubule cytoskeleton organization,1e-06,681,300
+gi_tract,GO:BP,cellular response to stress,1e-06,1856,300
+gi_tract,GO:BP,embryo development ending in birth or egg hatching,1e-06,687,300
+gi_tract,GO:BP,cytoskeleton organization,2e-06,1534,300
+gi_tract,GO:BP,metaphase/anaphase transition of mitotic cell cycle,2e-06,97,300
+gi_tract,GO:BP,epithelium development,2e-06,1234,300
+gi_tract,GO:BP,G1/S transition of mitotic cell cycle,2e-06,212,300
+gi_tract,GO:BP,metaphase/anaphase transition of cell cycle,3e-06,100,300
+gi_tract,GO:BP,collagen metabolic process,4e-06,102,300
+gi_tract,GO:BP,positive regulation of macromolecule biosynthetic process,5e-06,2538,300
+gi_tract,GO:BP,positive regulation of biosynthetic process,5e-06,2645,300
+gi_tract,GO:BP,response to stress,6e-06,3984,300
+gi_tract,GO:BP,cellular response to stimulus,6e-06,7425,300
+gi_tract,GO:BP,attachment of spindle microtubules to kinetochore,7e-06,54,300
+gi_tract,GO:BP,negative regulation of cellular component organization,8e-06,695,300
+gi_tract,GO:BP,DNA recombination,9e-06,348,300
+gi_tract,GO:BP,cell cycle G2/M phase transition,1.1e-05,156,300
+gi_tract,GO:BP,positive regulation of chromosome segregation,1.2e-05,30,300
+gi_tract,GO:BP,positive regulation of developmental process,1.3e-05,1305,300
+gi_tract,GO:BP,regulation of mitotic metaphase/anaphase transition,1.3e-05,93,300
+gi_tract,GO:BP,cell cycle G1/S phase transition,1.6e-05,239,300
+gi_tract,GO:BP,positive regulation of cell population proliferation,1.8e-05,923,300
+gi_tract,GO:BP,regulation of metaphase/anaphase transition of cell cycle,1.9e-05,96,300
+gi_tract,GO:BP,G2/M transition of mitotic cell cycle,2e-05,139,300
+gi_tract,GO:BP,cell adhesion,2.2e-05,1512,300
+gi_tract,GO:BP,negative regulation of chromosome organization,2.2e-05,97,300
+gi_tract,GO:BP,positive regulation of cell differentiation,2.5e-05,852,300
+gi_tract,GO:BP,membraneless organelle assembly,2.7e-05,436,300
+gi_tract,GO:BP,regulation of mitotic sister chromatid separation,2.7e-05,62,300
+gi_tract,GO:BP,regulation of mitotic nuclear division,3e-05,121,300
+gi_tract,GO:BP,regulation of attachment of spindle microtubules to kinetochore,3.9e-05,23,300
+gi_tract,GO:BP,regulation of nuclear division,4e-05,147,300
+gi_tract,GO:BP,DNA integrity checkpoint signaling,4.1e-05,124,300
+gi_tract,GO:BP,head development,4.2e-05,787,300
+gi_tract,GO:BP,mitotic sister chromatid separation,4.4e-05,65,300
+gi_tract,GO:BP,negative regulation of nuclear division,4.4e-05,65,300
+gi_tract,GO:BP,spindle assembly checkpoint signaling,4.5e-05,49,300
+gi_tract,GO:BP,mitotic spindle checkpoint signaling,4.5e-05,49,300
+gi_tract,GO:BP,mitotic spindle assembly checkpoint signaling,4.5e-05,49,300
+gi_tract,GO:BP,regulation of G2/M transition of mitotic cell cycle,4.9e-05,104,300
+gi_tract,GO:BP,circulatory system development,5e-05,1135,300
+gi_tract,GO:BP,protein localization to nucleus,5.4e-05,319,300
+gi_tract,GO:BP,spindle checkpoint signaling,5.4e-05,50,300
+gi_tract,GO:BP,negative regulation of mitotic sister chromatid segregation,6.5e-05,51,300
+gi_tract,GO:BP,negative regulation of mitotic sister chromatid separation,6.5e-05,51,300
+gi_tract,GO:BP,negative regulation of mitotic metaphase/anaphase transition,6.5e-05,51,300
+gi_tract,GO:BP,negative regulation of sister chromatid segregation,6.5e-05,51,300
+gi_tract,GO:BP,negative regulation of organelle organization,7.2e-05,357,300
+gi_tract,GO:BP,negative regulation of RNA metabolic process,8.8e-05,1389,300
+gi_tract,GO:BP,negative regulation of chromosome separation,9.2e-05,53,300
+gi_tract,GO:BP,negative regulation of chromosome segregation,9.2e-05,53,300
+gi_tract,GO:BP,negative regulation of metaphase/anaphase transition of cell cycle,9.2e-05,53,300
+gi_tract,GO:BP,regulation of macromolecule metabolic process,0.000113,6392,300
+gi_tract,GO:BP,cellular response to chemical stimulus,0.000115,2199,300
+gi_tract,GO:BP,DNA-templated DNA replication,0.000138,162,300
+gi_tract,GO:BP,in utero embryonic development,0.000139,405,300
+gi_tract,GO:BP,positive regulation of cellular component organization,0.000149,1091,300
+gi_tract,GO:BP,regulation of nucleobase-containing compound metabolic process,0.000172,3954,300
+gi_tract,GO:BP,signal transduction in response to DNA damage,0.000179,192,300
+gi_tract,GO:BP,regulation of cell cycle G2/M phase transition,0.000183,117,300
+gi_tract,GO:BP,vasculature development,0.000202,758,300
+gi_tract,GO:BP,meiotic cell cycle process,0.000204,222,300
+gi_tract,GO:BP,microtubule-based process,0.000205,1015,300
+gi_tract,GO:BP,cell migration,0.00023,1532,300
+gi_tract,GO:BP,negative regulation of mitotic nuclear division,0.000242,59,300
+gi_tract,GO:BP,centrosome cycle,0.000243,144,300
+gi_tract,GO:BP,regulation of multicellular organismal development,0.000251,1392,300
+gi_tract,GO:BP,blood vessel development,0.000271,727,300
+gi_tract,GO:BP,positive regulation of multicellular organismal process,0.000274,1639,300
+gi_tract,GO:BP,endoderm formation,0.000281,60,300
+gi_tract,GO:BP,meiotic nuclear division,0.000287,199,300
+gi_tract,GO:BP,brain development,0.000352,736,300
+gi_tract,GO:BP,nervous system development,0.000385,2597,300
+gi_tract,GO:BP,animal organ morphogenesis,0.00042,1000,300
+gi_tract,GO:BP,negative regulation of DNA-templated transcription,0.000423,1275,300
+gi_tract,GO:BP,RNA-templated DNA biosynthetic process,0.000434,63,300
+gi_tract,GO:BP,embryonic morphogenesis,0.000453,623,300
+gi_tract,GO:BP,positive regulation of chromosome organization,0.000461,104,300
+gi_tract,GO:BP,response to stimulus,0.000487,9051,300
+gi_tract,GO:BP,negative regulation of RNA biosynthetic process,0.00051,1284,300
+gi_tract,GO:BP,regulation of protein metabolic process,0.000514,1574,300
+gi_tract,GO:BP,epithelial tube morphogenesis,0.000522,333,300
+gi_tract,GO:BP,mitotic metaphase chromosome alignment,0.000572,65,300
+gi_tract,GO:BP,DNA damage response,0.000644,929,300
+gi_tract,GO:BP,microtubule organizing center organization,0.000668,157,300
+gi_tract,GO:BP,regulation of transferase activity,0.000676,408,300
+gi_tract,KEGG,Protein digestion and absorption,0.000732,103,300
+gi_tract,GO:BP,regulation of cell division,0.000763,186,300
+gi_tract,GO:BP,central nervous system development,0.000957,1035,300
+gi_tract,GO:BP,positive regulation of cell cycle phase transition,0.000981,112,300
+gi_tract,GO:BP,endodermal cell differentiation,0.000984,51,300
+gi_tract,GO:BP,telomere maintenance,0.001103,164,300
+gi_tract,GO:BP,positive regulation of mitotic cell cycle phase transition,0.001143,91,300
+gi_tract,GO:BP,DNA biosynthetic process,0.001183,165,300
+gi_tract,GO:BP,regulation of metabolic process,0.001201,6900,300
+gi_tract,GO:BP,spindle assembly,0.001211,139,300
+gi_tract,GO:BP,cytokinesis,0.001271,194,300
+gi_tract,GO:BP,negative regulation of macromolecule metabolic process,0.001365,3080,300
+gi_tract,GO:BP,telomere maintenance via telomere lengthening,0.001398,72,300
+gi_tract,GO:BP,regulation of cytokinesis,0.001402,93,300
+gi_tract,GO:BP,cellular response to oxygen-containing compound,0.001488,1194,300
+gi_tract,GO:BP,regulation of DNA replication,0.001525,117,300
+gi_tract,GO:BP,regulation of telomere maintenance via telomere lengthening,0.001551,54,300
+gi_tract,GO:BP,DNA replication initiation,0.001657,38,300
+gi_tract,GO:BP,meiotic cell cycle,0.001955,295,300
+gi_tract,GO:BP,mitotic DNA integrity checkpoint signaling,0.001988,75,300
+gi_tract,GO:BP,blood vessel morphogenesis,0.002039,632,300
+gi_tract,GO:BP,phosphorylation,0.00243,1077,300
+gi_tract,GO:BP,positive regulation of mitotic cell cycle,0.002515,123,300
+gi_tract,GO:BP,positive regulation of telomere maintenance via telomere lengthening,0.002522,26,300
+gi_tract,GO:BP,centrosome duplication,0.002783,78,300
+gi_tract,GO:BP,telomere maintenance via telomerase,0.003111,59,300
+gi_tract,GO:BP,regulation of multicellular organismal process,0.003298,2923,300
+gi_tract,GO:BP,response to oxygen-containing compound,0.003489,1632,300
+gi_tract,GO:BP,response to chemical,0.003661,3863,300
+gi_tract,GO:BP,negative regulation of metabolic process,0.003691,3276,300
+gi_tract,GO:BP,formation of primary germ layer,0.003732,128,300
+gi_tract,GO:BP,negative regulation of developmental process,0.00396,916,300
+gi_tract,GO:BP,growth,0.004341,920,300
+gi_tract,GO:BP,positive regulation of DNA metabolic process,0.00455,280,300
+gi_tract,GO:BP,localization,0.004775,5493,300
+gi_tract,GO:BP,DNA repair,0.005011,622,300
+gi_tract,GO:BP,fibroblast proliferation,0.005131,107,300
+gi_tract,GO:BP,regulation of telomere maintenance via telomerase,0.005479,45,300
+gi_tract,GO:BP,regulation of DNA biosynthetic process,0.005768,85,300
+gi_tract,GO:BP,respiratory system development,0.005969,221,300
+gi_tract,GO:BP,telomere organization,0.006132,191,300
+gi_tract,GO:BP,positive regulation of DNA biosynthetic process,0.006385,46,300
+gi_tract,GO:BP,protein metabolic process,0.006797,4467,300
+gi_tract,KEGG,Progesterone-mediated oocyte maturation,0.007312,109,300
+gi_tract,GO:BP,regulation of cell migration,0.007428,944,300
+gi_tract,GO:BP,macromolecule localization,0.007501,2876,300
+gi_tract,GO:BP,endoderm development,0.007716,88,300
+gi_tract,KEGG,ECM-receptor interaction,0.00797,89,300
+gi_tract,GO:BP,forebrain development,0.008909,403,300
+gi_tract,GO:BP,regulation of phosphorylation,0.008966,560,300
+gi_tract,GO:BP,positive regulation of protein metabolic process,0.009292,863,300
+gi_tract,GO:BP,programmed cell death,0.009754,1958,300
+gi_tract,GO:BP,DNA damage checkpoint signaling,0.009864,115,300
+gi_tract,GO:BP,cell death,0.010339,1962,300
+gi_tract,GO:BP,signaling,0.010924,6558,300
+gi_tract,GO:BP,mitotic DNA damage checkpoint signaling,0.012907,71,300
+gi_tract,GO:BP,positive regulation of protein localization to nucleus,0.013349,94,300
+gi_tract,GO:BP,regulation of protein localization to nucleus,0.013432,146,300
+gi_tract,GO:BP,regulation of phosphorus metabolic process,0.013684,702,300
+gi_tract,GO:BP,signal transduction,0.013913,6063,300
+gi_tract,GO:BP,developmental growth,0.01445,661,300
+gi_tract,GO:BP,telencephalon development,0.014478,272,300
+gi_tract,GO:BP,regulation of microtubule-based process,0.014478,272,300
+gi_tract,GO:BP,regulation of molecular function,0.014598,1070,300
+gi_tract,GO:BP,positive regulation of DNA-templated transcription,0.015265,1672,300
+gi_tract,GO:BP,skeletal system development,0.015543,538,300
+gi_tract,GO:BP,positive regulation of RNA biosynthetic process,0.015744,1674,300
+gi_tract,GO:BP,negative regulation of transcription by RNA polymerase II,0.015839,933,300
+gi_tract,GO:BP,protein phosphorylation,0.016647,982,300
+gi_tract,GO:BP,regulation of G1/S transition of mitotic cell cycle,0.017392,150,300
+gi_tract,GO:BP,mitotic G2 DNA damage checkpoint signaling,0.018965,36,300
+gi_tract,GO:BP,gland development,0.018976,425,300
+gi_tract,GO:BP,apoptotic process,0.019126,1898,300
+gi_tract,GO:BP,mitotic G2/M transition checkpoint,0.019199,54,300
+gi_tract,GO:BP,angiogenesis,0.019573,546,300
+gi_tract,GO:BP,cell motility,0.019761,1794,300
+gi_tract,GO:BP,mitotic cytokinesis,0.020438,99,300
+gi_tract,GO:BP,regulation of kinase activity,0.021589,353,300
+gi_tract,GO:BP,mitotic spindle assembly,0.02374,77,300
+gi_tract,GO:BP,cell communication,0.026145,6598,300
+gi_tract,GO:BP,regulation of cell motility,0.026475,1005,300
+gi_tract,GO:BP,double-strand break repair via homologous recombination,0.026652,187,300
+gi_tract,GO:BP,double-strand break repair,0.026656,322,300
+gi_tract,GO:BP,regulation of cellular component biogenesis,0.027004,1006,300
+gi_tract,GO:BP,cellular response to lipid,0.027327,600,300
+gi_tract,GO:BP,positive regulation of telomere maintenance via telomerase,0.027528,23,300
+gi_tract,KEGG,Cytoskeleton in muscle cells,0.028163,233,300
+gi_tract,GO:BP,DNA-templated transcription,0.029517,3523,300
+gi_tract,GO:BP,skin development,0.029885,325,300
+gi_tract,GO:BP,regulation of cell adhesion,0.030571,780,300
+gi_tract,GO:BP,negative regulation of DNA metabolic process,0.031353,131,300
+gi_tract,GO:BP,meiosis I,0.033508,132,300
+gi_tract,GO:BP,negative regulation of DNA replication,0.034376,24,300
+gi_tract,GO:BP,recombinational repair,0.034713,192,300
+gi_tract,GO:BP,regulation of protein kinase activity,0.036046,330,300
+gi_tract,GO:BP,lung development,0.038488,194,300
+gi_tract,GO:BP,organelle localization,0.039333,614,300
+gi_tract,GO:BP,gastrulation,0.040507,195,300
+gi_tract,GO:BP,regulation of cytoskeleton organization,0.041159,531,300
+gi_tract,GO:BP,extracellular matrix assembly,0.04128,41,300
+gi_tract,GO:BP,regulation of DNA-templated DNA replication,0.04128,41,300
+gi_tract,GO:BP,protein localization to organelle,0.042392,887,300
+gi_tract,GO:BP,attachment of mitotic spindle microtubules to kinetochore,0.042479,25,300
+gi_tract,GO:BP,respiratory tube development,0.047126,198,300
+gi_tract,GO:BP,negative regulation of cell differentiation,0.047367,665,300
+gi_tract,GO:BP,positive regulation of RNA metabolic process,0.048877,1804,300
+gi_tract,GO:BP,positive regulation of gene expression,0.049129,1184,300
